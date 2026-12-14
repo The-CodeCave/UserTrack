@@ -14,7 +14,7 @@
     "og": "node scripts/og.mjs"
   },
   "dependencies": {
-    "convex": "^1.45.0",
+    "convex": "^1.48.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "serve": "^14.2.4"
